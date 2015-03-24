@@ -24,3 +24,5 @@ Cada programa independiente deberá tener:
 Las librerías de la base de datos SÓLO estará del lado del servidor, no se podrá importar librería de este estilo en el cliente, ni tener modelos en el mismo. el envío de objetos remotos se hará mediante el objeto MAP desde servidor hacia cliente, y desde cliente a servidor se hará con los métodos pasando parametros individuales.
 
 el puerto utlizado será 20000.
+
+Al terminar un issue, se deberá etiquetar con TESTING, Y NO cerrar el issue, scrum master mirará el código y testeará desde la interfaz grafica el funcionamiento del mismo, comentando errores en el issue o cerrando el mismo. 
