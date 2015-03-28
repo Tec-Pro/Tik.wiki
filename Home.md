@@ -26,3 +26,5 @@ Las librerías de la base de datos SÓLO estará del lado del servidor, no se po
 el puerto utlizado será 20000.
 
 Al terminar un issue, se deberá etiquetar con TESTING, Y NO cerrar el issue, scrum master mirará el código y testeará desde la interfaz grafica el funcionamiento del mismo, comentando errores en el issue o cerrando el mismo. 
+
+Los controladores e interfaces de ABMS(crear productos, categorias, usuarios, proveedores, etc) se deberan alojar en el proyecto adminTik, ya que solo el administrador tendrá acceso a la alta modificación y eliminación de cualquier servicio.
